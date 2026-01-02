@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "2024-01-15",
+    "amount": 25.5,
+    "category": "Food",
+    "description": "Lunch at restaurant"
+  },
+  {
+    "id": 2,
+    "date": "2025-3-2",
+    "amount": 63543.0,
+    "category": "fsg",
+    "description": "fggf"
+  }
+]

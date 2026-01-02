@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "date": "2024-01-15",
+    "amount": 25.50,
+    "category": "Food",
+    "description": "Lunch at restaurant"
+  }
+]
